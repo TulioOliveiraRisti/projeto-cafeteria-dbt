@@ -1,0 +1,24 @@
+name: 'cafeteria'
+version: '1.0.0'
+
+profile: 'cafeteria'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  cafeteria:
+    prata:
+      +materialized: table
+      +schema: prata
+    ouro:
+      +materialized: table
+      +schema: ouro

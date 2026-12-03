@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: cafeteria
+    database: meu-projeto-gcp-516416
+    schema: cafeteria_bronze
+    tables:
+      - name: lojas_bronze
+      - name: produtos_bronze
+      - name: vendas_bronze

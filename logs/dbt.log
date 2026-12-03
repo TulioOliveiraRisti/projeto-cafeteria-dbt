@@ -1,0 +1,196 @@
+[0m11:11:41.810235 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002319A39C170>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002319CEAA480>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002319CEAB380>]}
+
+
+============================== 11:11:41.832653 | 3ee27b24-80fe-43eb-94c1-0dbcf2c0d1c2 ==============================
+[0m11:11:41.832653 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m11:11:41.835029 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Túlio Risti\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init cafeteria', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m11:11:41.839110 [debug] [MainThread]: Tracking: tracking
+[0m11:11:42.031587 [debug] [MainThread]: Starter project path: C:\Users\Túlio Risti\OneDrive - risti.com.br\Curso  DBT\.venv\Lib\site-packages\dbt\include\starter_project
+[0m11:11:42.094958 [info ] [MainThread]: Setting up your profile.
+[0m11:12:29.973037 [info ] [MainThread]: Profile cafeteria written to C:\Users\Túlio Risti\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m11:12:29.995937 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m11:12:29.996895 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m11:12:29.996895 [info ] [MainThread]: python version: 3.12.10
+[0m11:12:29.997901 [info ] [MainThread]: python path: C:\Users\Túlio Risti\OneDrive - risti.com.br\Curso  DBT\.venv\Scripts\python.exe
+[0m11:12:29.997901 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m11:12:30.090535 [info ] [MainThread]: Using profiles dir at C:\Users\Túlio Risti\.dbt
+[0m11:12:30.090535 [info ] [MainThread]: Using profiles.yml file at C:\Users\Túlio Risti\.dbt\profiles.yml
+[0m11:12:30.090535 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Túlio Risti\OneDrive - risti.com.br\Curso  DBT\projeto-cafeteria-dbt\cafeteria\dbt_project.yml
+[0m11:12:30.090535 [info ] [MainThread]: adapter type: bigquery
+[0m11:12:30.090535 [info ] [MainThread]: adapter version: 1.12.4
+[0m11:12:30.191860 [info ] [MainThread]: Configuration:
+[0m11:12:30.191860 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m11:12:30.191860 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m11:12:30.191860 [info ] [MainThread]: Required dependencies:
+[0m11:12:30.191860 [debug] [MainThread]: Executing "git --help"
+[0m11:12:30.269556 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m11:12:30.270579 [debug] [MainThread]: STDERR: "b''"
+[0m11:12:30.270579 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m11:12:30.271755 [info ] [MainThread]: Connection:
+[0m11:12:30.273212 [info ] [MainThread]:   method: oauth
+[0m11:12:30.273212 [info ] [MainThread]:   database: meu-projeto-gcp-51641
+[0m11:12:30.274216 [info ] [MainThread]:   execution_project: meu-projeto-gcp-51641
+[0m11:12:30.274216 [info ] [MainThread]:   schema: cafeteria
+[0m11:12:30.274216 [info ] [MainThread]:   location: US
+[0m11:12:30.275665 [info ] [MainThread]:   priority: interactive
+[0m11:12:30.275665 [info ] [MainThread]:   maximum_bytes_billed: None
+[0m11:12:30.275665 [info ] [MainThread]:   reservation: None
+[0m11:12:30.276778 [info ] [MainThread]:   impersonate_service_account: None
+[0m11:12:30.276778 [info ] [MainThread]:   job_retry_deadline_seconds: None
+[0m11:12:30.278277 [info ] [MainThread]:   job_retries: 1
+[0m11:12:30.278277 [info ] [MainThread]:   job_creation_timeout_seconds: None
+[0m11:12:30.278277 [info ] [MainThread]:   job_execution_timeout_seconds: 300
+[0m11:12:30.278277 [info ] [MainThread]:   job_link_info_level_log: False
+[0m11:12:30.279724 [info ] [MainThread]:   timeout_seconds: 300
+[0m11:12:30.279724 [info ] [MainThread]:   client_id: None
+[0m11:12:30.280995 [info ] [MainThread]:   token_uri: None
+[0m11:12:30.280995 [info ] [MainThread]:   compute_region: None
+[0m11:12:30.280995 [info ] [MainThread]:   dataproc_cluster_name: None
+[0m11:12:30.282250 [info ] [MainThread]:   gcs_bucket: None
+[0m11:12:30.282250 [info ] [MainThread]:   dataproc_batch: None
+[0m11:12:30.282250 [info ] [MainThread]: Registered adapter: bigquery=1.12.4
+[0m11:12:31.268469 [debug] [MainThread]: Acquiring new bigquery connection 'debug'
+[0m11:12:31.269469 [debug] [MainThread]: On debug: select 1 as id
+[0m11:12:31.269469 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:12:37.948159 [error] [MainThread]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=meu-projeto-gcp-51641&j=bq:US:a71ae238-c178-4620-b35f-6d2391998538&page=queryresults
+[0m11:12:37.951603 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m11:12:37.952602 [info ] [MainThread]: [31m1 check failed:[0m
+[0m11:12:37.954065 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  Not found: Project meu-projeto-gcp-51641
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m11:12:37.954065 [info ] [MainThread]: Your new dbt project "cafeteria" was created!
+Initialized new project in C:\Users\Túlio Risti\OneDrive - risti.com.br\Curso  DBT\projeto-cafeteria-dbt\cafeteria\cafeteria
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:12:37.955243 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m11:12:37.957369 [debug] [MainThread]: Command `dbt init` succeeded at 11:12:37.956274 after 56.60 seconds
+[0m11:12:37.957369 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m11:12:37.958376 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002319CC8A420>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002319C787230>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000231B74E41A0>]}
+[0m11:12:37.958376 [debug] [MainThread]: Flushing usage events
+[0m11:12:38.822442 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:13:11.863182 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C1E72A5370>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C1E96FBFE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C1E581AC30>]}
+
+
+============================== 11:13:11.871940 | 3981b3cb-0102-4180-a23c-3b4542884a83 ==============================
+[0m11:13:11.871940 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m11:13:11.872944 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Túlio Risti\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt init cafeteria', 'log_path': 'logs'}
+[0m11:13:11.873948 [debug] [MainThread]: Tracking: tracking
+[0m11:13:11.937486 [info ] [MainThread]: A project called cafeteria already exists here.
+[0m11:13:11.939705 [debug] [MainThread]: Command `dbt init` succeeded at 11:13:11.938699 after 0.28 seconds
+[0m11:13:11.939705 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C1E718BF50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C1E5B17440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C1E581AC30>]}
+[0m11:13:11.940717 [debug] [MainThread]: Flushing usage events
+[0m11:13:12.774494 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:13:49.880547 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000274B9F88F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000274B9F8B410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000274B9F8B320>]}
+
+
+============================== 11:13:49.893561 | aa9fa2cd-9668-4ebc-bc40-be6a1d55c291 ==============================
+[0m11:13:49.893561 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m11:13:49.895323 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Túlio Risti\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt init cafeteria', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m11:13:49.896873 [debug] [MainThread]: Tracking: tracking
+[0m11:13:49.938522 [info ] [MainThread]: A project called cafeteria already exists here.
+[0m11:13:49.938522 [debug] [MainThread]: Command `dbt init` succeeded at 11:13:49.938522 after 0.21 seconds
+[0m11:13:49.940443 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000274B90113D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000274B9B3FA40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000274B9DF0740>]}
+[0m11:13:49.940443 [debug] [MainThread]: Flushing usage events
+[0m11:13:50.840179 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:14:47.858397 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024BA9F85400>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024BA7FFC230>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024BAA719CA0>]}
+
+
+============================== 11:14:47.869089 | a0e6d0de-77f3-43af-8f3b-09050577b9af ==============================
+[0m11:14:47.869089 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m11:14:47.870092 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Túlio Risti\\.dbt', 'invocation_command': 'dbt init cafeteria', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m11:14:47.871285 [debug] [MainThread]: Tracking: tracking
+[0m11:14:47.925088 [debug] [MainThread]: Starter project path: C:\Users\Túlio Risti\OneDrive - risti.com.br\Curso  DBT\.venv\Lib\site-packages\dbt\include\starter_project
+[0m11:14:47.955240 [info ] [MainThread]: Setting up your profile.
+[0m11:15:31.169565 [info ] [MainThread]: Profile cafeteria written to C:\Users\Túlio Risti\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m11:15:31.175394 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m11:15:31.175394 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m11:15:31.180062 [info ] [MainThread]: python version: 3.12.10
+[0m11:15:31.180062 [info ] [MainThread]: python path: C:\Users\Túlio Risti\OneDrive - risti.com.br\Curso  DBT\.venv\Scripts\python.exe
+[0m11:15:31.180062 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m11:15:31.272826 [info ] [MainThread]: Using profiles dir at C:\Users\Túlio Risti\.dbt
+[0m11:15:31.272826 [info ] [MainThread]: Using profiles.yml file at C:\Users\Túlio Risti\.dbt\profiles.yml
+[0m11:15:31.280335 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Túlio Risti\OneDrive - risti.com.br\Curso  DBT\projeto-cafeteria-dbt\cafeteria\dbt_project.yml
+[0m11:15:31.280335 [info ] [MainThread]: adapter type: bigquery
+[0m11:15:31.280335 [info ] [MainThread]: adapter version: 1.12.4
+[0m11:15:31.387741 [info ] [MainThread]: Configuration:
+[0m11:15:31.387741 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m11:15:31.387741 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m11:15:31.387741 [info ] [MainThread]: Required dependencies:
+[0m11:15:31.387741 [debug] [MainThread]: Executing "git --help"
+[0m11:15:31.449246 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m11:15:31.450258 [debug] [MainThread]: STDERR: "b''"
+[0m11:15:31.450258 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m11:15:31.451279 [info ] [MainThread]: Connection:
+[0m11:15:31.451279 [info ] [MainThread]:   method: oauth
+[0m11:15:31.451279 [info ] [MainThread]:   database: meu-projeto-gcp-516416
+[0m11:15:31.452306 [info ] [MainThread]:   execution_project: meu-projeto-gcp-516416
+[0m11:15:31.452306 [info ] [MainThread]:   schema: cafeteria
+[0m11:15:31.452306 [info ] [MainThread]:   location: US
+[0m11:15:31.453319 [info ] [MainThread]:   priority: interactive
+[0m11:15:31.453319 [info ] [MainThread]:   maximum_bytes_billed: None
+[0m11:15:31.453951 [info ] [MainThread]:   reservation: None
+[0m11:15:31.455085 [info ] [MainThread]:   impersonate_service_account: None
+[0m11:15:31.455085 [info ] [MainThread]:   job_retry_deadline_seconds: None
+[0m11:15:31.455085 [info ] [MainThread]:   job_retries: 1
+[0m11:15:31.456092 [info ] [MainThread]:   job_creation_timeout_seconds: None
+[0m11:15:31.457043 [info ] [MainThread]:   job_execution_timeout_seconds: 300
+[0m11:15:31.458143 [info ] [MainThread]:   job_link_info_level_log: False
+[0m11:15:31.458143 [info ] [MainThread]:   timeout_seconds: 300
+[0m11:15:31.458143 [info ] [MainThread]:   client_id: None
+[0m11:15:31.459155 [info ] [MainThread]:   token_uri: None
+[0m11:15:31.459155 [info ] [MainThread]:   compute_region: None
+[0m11:15:31.460168 [info ] [MainThread]:   dataproc_cluster_name: None
+[0m11:15:31.461178 [info ] [MainThread]:   gcs_bucket: None
+[0m11:15:31.461178 [info ] [MainThread]:   dataproc_batch: None
+[0m11:15:31.462196 [info ] [MainThread]: Registered adapter: bigquery=1.12.4
+[0m11:15:32.269990 [debug] [MainThread]: Acquiring new bigquery connection 'debug'
+[0m11:15:32.269990 [debug] [MainThread]: On debug: select 1 as id
+[0m11:15:32.269990 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:15:36.168218 [debug] [MainThread]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=meu-projeto-gcp-516416&j=bq:US:bf2f77cb-9b01-4c3d-bcd2-242fca7d984c&page=queryresults
+[0m11:15:36.525595 [debug] [MainThread]: SQL status: OK in 0.356 seconds
+[0m11:15:40.609692 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m11:15:40.611103 [info ] [MainThread]: [32mAll checks passed![0m
+[0m11:15:40.612111 [info ] [MainThread]: Your new dbt project "cafeteria" was created!
+Initialized new project in C:\Users\Túlio Risti\OneDrive - risti.com.br\Curso  DBT\projeto-cafeteria-dbt\cafeteria\cafeteria
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:15:40.615377 [debug] [MainThread]: Command `dbt init` succeeded at 11:15:40.615377 after 52.96 seconds
+[0m11:15:40.617435 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m11:15:40.618457 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024BAA92D7C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024BC7471A90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024BC5610F80>]}
+[0m11:15:40.619480 [debug] [MainThread]: Flushing usage events
+[0m11:15:41.614812 [debug] [MainThread]: An error was encountered while trying to flush usage events
